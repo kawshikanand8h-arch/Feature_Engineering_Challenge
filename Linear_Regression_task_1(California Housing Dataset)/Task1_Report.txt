@@ -1,0 +1,111 @@
+
+============================================================
+TASK 1 - REGRESSION PIPELINE REPORT
+============================================================
+
+Dataset
+-------
+California Housing Dataset
+
+Target Variable
+---------------
+HouseValue
+
+============================================================
+EDA SUMMARY
+============================================================
+
+1. Dataset contains 20,640 records.
+
+2. No missing values were found.
+
+3. No duplicate rows were found.
+
+4. Dataset contains only numerical features.
+
+5. Median Income shows the strongest positive
+   correlation with House Value.
+
+6. Some features contain outliers.
+
+============================================================
+FEATURE ENGINEERING
+============================================================
+
+Created Features
+
+1. RoomsPerPerson
+
+2. BedroomRatio
+
+3. IncomePerPerson
+
+4. AgeIncomeInteraction
+
+============================================================
+MODELS USED
+============================================================
+
+1. Ridge Regression
+
+2. Random Forest Regressor
+
+3. XGBoost Regressor
+
+============================================================
+MODEL PERFORMANCE
+============================================================
+
+           Model      MAE     RMSE  R2 Score
+Ridge Regression 0.466959 0.649425  0.678151
+   Random Forest 0.312949 0.489351  0.817260
+         XGBoost 0.299456 0.455196  0.841879
+
+============================================================
+BEST MODEL
+============================================================
+
+Model
+
+XGBoost
+
+MAE
+
+0.2995
+
+RMSE
+
+0.4552
+
+R² Score
+
+0.8419
+
+============================================================
+CONCLUSION
+============================================================
+
+The project successfully implemented a complete
+machine learning regression pipeline.
+
+EDA was performed.
+
+Feature Engineering was completed.
+
+Three regression algorithms were trained.
+
+Hyperparameter tuning was applied.
+
+Models were evaluated using
+
+MAE
+
+RMSE
+
+R² Score
+
+The best performing model was selected
+based on the highest R² Score.
+
+============================================================
+
